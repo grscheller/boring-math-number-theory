@@ -20,6 +20,8 @@ PyPI projects.
 
     description
     usage
+    releases
+    changelog
 
 .. toctree::
     :caption: API Documentation

@@ -4,7 +4,7 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "boring-math-number-theory"
-version = "2.1.2"
+version = "5.0.0"
 description = "Number theory library."
 readme = "README.md"
 requires-python = ">=3.14"  # floor: PEP 649/749 deferred annotations — class-level self-reference NameErrors on <3.14
@@ -28,13 +28,13 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "pythonic-fp-circulararray>=6.1.1",
-  "pythonic-fp-iterables>=5.1.4",
+  "pythonic-fp-circulararray>=6.4.0,<7",
+  "pythonic-fp-iterables>=6.0.0,<7",
 ]
 
 [project.urls]
 Changelog = "https://github.com/grscheller/boring-math-number-theory/blob/main/CHANGELOG.md"
-Documentation ="https://grscheller.github.io/boring-math-number-theory/release/html/"
+Documentation = "https://grscheller.github.io/boring-math-number-theory"
 Homepage = "https://grscheller.github.io/boring-math/"
 Source = "https://github.com/grscheller/boring-math-number-theory"
 
