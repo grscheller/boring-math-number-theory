@@ -14,7 +14,17 @@ See [Semantic Versioning 2.0.0](https://semver.org).
 
 ## Releases and other important milestones
 
-### PyPI Release v2.1.1 - 2026-05-19
+### PyPI Release v5.0.0 - 2026-12-01
+
+Part of a coordinated boring-math 5.0.0 PyPI release. Start of a new
+rolling release series capped at `>=5.0,<6` Modeled after what
+was done for my PyPI pythonic-fp 6.1.0 family of projects for document
+generation.
+
+Also removed `CHANGELOG.rst`. The CHANGELOG was originally reStructuredText.
+This will break some PyPI CHANGELOG links for previous releases.
+
+### PyPI Release v2.1.1 - 2026-09-19
 
 Start of an effort to standardize the boring-math and the pythonic-fp
 documentation. This first step has brought boring-math-number-theory in
