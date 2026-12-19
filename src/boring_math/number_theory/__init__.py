@@ -68,15 +68,31 @@ def gcd(m: int, n: int, /) -> int:
         :param n: Second int for gcd calculation.
         :returns: The gcd of the absolute values of ``m`` and ``n``.
 
+        .. warning::
+
+            This implementation takes ``gcd(0, 0) = 1``, unlike the
+            usual convention taken by the standard library where
+            ``math.gcd(0, 0) = 0``.
+
         .. note::
 
-            - mathematically the ``gcd(0, 0)`` does not exist
+            - ``gcd(0, 0)`` is mathematically degenerate
 
-              - taking ``gcd(0, 0) = 1``
-
-                - Better choice than ``math.gcd(0, 0) = 0``.
-                - More mathematically justified.
-                - Eliminates lcm & coprime having to edge case test.
+              - Under the "largest common divisor" definition, undefined:
+                every integer divides ``0``, so no largest one exists.
+              - Under the ideal-theoretic definition (the non-negative
+                generator of ``(m) + (n)`` in the PID ``ℤ``), well-defined
+                and equal to ``0``; likewise ``0`` is the identity element
+                of ``gcd`` as a monoid operation (``gcd(m, 0) = m``), so
+                idempotence of meet would force ``gcd(0, 0) = 0``.
+              - This implementation instead takes ``gcd(0, 0) = 1`` by
+                convention, treating the pair as excluded/degenerate input
+                (akin to how ``0 ≠ 1`` excludes the trivial ring from being
+                a field) rather than a case with a derivable "true" value.
+              - The payoff is purely practical, not a deeper mathematical
+                claim: it keeps ``gcd`` total so ``lcm`` and ``coprime``
+                need no ``(0, 0)`` edge case of their own, the same spirit
+                as the empty-product convention ``0! = 1``.
 
     """
     if 0 == m == n:
