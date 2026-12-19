@@ -14,6 +14,11 @@ See [Semantic Versioning 2.0.0](https://semver.org).
 
 ## Releases and other important milestones
 
+### PyPI Release v5.0.1 - 2026-12-19
+
+Removed `releases.rst` from the docs. Redundant with the PyPI release
+history and an ongoing maintenance burden. No API changes.
+
 ### PyPI Release v5.0.0 - 2026-12-01
 
 Part of a coordinated boring-math 5.0.0 PyPI release. Start of a new
